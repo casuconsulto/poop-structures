@@ -1,0 +1,17 @@
+{
+  "embed": {
+    "web": true,
+    "identity": {
+      "title": "poop structures \u2014 smallest honest proof",
+      "description": "a live-coding music dsl where notes and audio are both first-class citizens, written to be used every day \u2014 a song a day, in a language worth enjoying.",
+      "canonical_url": "https://poop-structures.preview.casuconsulto.click/",
+      "image": "https://poop-structures.preview.casuconsulto.click/og-image.png",
+      "image_alt": "poop structures \u2014 smallest honest proof title card",
+      "twitter_card": "summary_large_image",
+      "theme_color": "#070807",
+      "favicon": "/favicon.svg",
+      "manifest": "/manifest.webmanifest"
+    },
+    "image_asset": "og-image.png"
+  }
+}
