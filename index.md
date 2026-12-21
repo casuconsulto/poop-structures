@@ -1,5 +1,7 @@
 # poop-structures — index
 
+what it is: a live-coding music dsl where notes and audio are both first-class citizens, written to be used every day — a song a day, in a language worth enjoying.
+
 agents: read this first. generated 2026-12-20 from deploy-budget registry + directory listing (casu doctor debt batch); edit freely, facts over prose.
 
 readme heading: poop structures
