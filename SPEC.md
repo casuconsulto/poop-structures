@@ -2,7 +2,9 @@
 
 a live-coding music dsl where notes and audio are both first-class citizens, written to be used every day.
 
-status: spec seed only. no implementation authorized yet.
+status: spec seed. the smallest honest proof (editor + playback)
+is built from it and live on the preview host; the rest of this
+spec is design, not yet build.
 provenance: main chat, dec 13 2026, ~02:56–03:03 cst. oz riffing after his phone died on the bus trying to send this idea; tacitus framing in reply. amended dec 13 2026 ~05:23 cst from the "poop structures — music dsl" side chat: ergonomics/syntax ruling (2.12), tacitus proposals in reply (3.9), open question 1 narrowed accordingly. amended dec 15 2026 ~19:32 cst, same side chat: oz's answer to what arrives first (2.13), tacitus proposals in reply (3.10). amended dec 15 2026 ~20:53 cst, same side chat: multiple modes, one of them programmatic (2.14), tacitus proposals in reply (3.11). amended dec 15 2026 ~21:00 cst, same side chat: what arrives after the drums (2.15), tacitus proposals in reply (3.12). oz's decisions and tacitus's proposals are labeled as such throughout — the mirror test applies: claims, evidence, and verdicts in separate columns, or in this case, decisions and proposals in separate sections so nobody later mistakes a tacitus suggestion for an oz ruling.
 name: "poop structures" is oz's typo for "loop structures," made in the founding message, immediately recognized as funnier, and kept. canon. working title until oz says otherwise, which he may never, because it rules.
 

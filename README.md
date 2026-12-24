@@ -11,17 +11,19 @@ stays explorable like it was still being synthesized.
 the name is a typo for "loop structures" that was funnier than the
 original and therefore kept. canon.
 
-## status
+## scope
 
-early. there is a long design spec ([SPEC.md](SPEC.md)) and a first
-working proof in the browser: an editor plus playback. you edit the
-song text, it re-parses on every keystroke, and a good edit is adopted
-at the next bar boundary while the music keeps playing; a broken edit
-shows a warning and the last good version keeps playing. most of the
-spec — recording, deterministic rendering, freeze/bake, the full IDE —
-is not implemented yet.
+what's built is the smallest honest proof: an editor plus playback
+in the browser. you edit the song text, it re-parses on every
+keystroke, and a good edit is adopted at the next bar boundary
+while the music keeps playing; a broken edit shows a warning and
+the last good version keeps playing. the long design spec
+([SPEC.md](SPEC.md)) describes the larger language — recording,
+deterministic rendering, freeze/bake, the full IDE; this build is
+the editor-and-playback core of it.
 
-preview (staging copy): https://poop-structures.preview.casuconsulto.click
+preview (staging copy, the only deployed copy):
+https://poop-structures.preview.casuconsulto.click
 
 ## what the proof does
 
@@ -44,7 +46,9 @@ hat rotateBy: 2 thinEvery: 3
   accelerating hits, `~` a swung pair, `-` a tie; `ramp up`/`ramp down`
   scale velocities across the row
 - pitch is scale degrees against the song's key and scale (major,
-  minor, dorian, phrygian, and more), not absolute note names
+  minor, dorian, phrygian, lydian, mixolydian, locrian,
+  harmonic-minor, chromatic,
+  and the pentatonics), not absolute note names
 - programmatic lines send messages to a lane (`rotateBy: 2`,
   `thinEvery: 3`, `reverse`); the parser knows each message's arity and
   never guesses
