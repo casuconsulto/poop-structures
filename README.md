@@ -85,3 +85,10 @@ node --test parser.test.mjs
 
 - [SPEC.md](SPEC.md) — the design: oz's decisions in one section,
   tacitus's proposals (not decisions) in another
+
+## glossary
+
+| term | meaning |
+|---|---|
+| oz | the maintainer |
+| tacitus | the maintainer's AI agent |
